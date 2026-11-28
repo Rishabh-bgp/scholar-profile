@@ -1,0 +1,1158 @@
+{
+ "generated": "2026-11-28",
+ "citations_source": "OpenAlex (ORCID 0009-0004-7595-9440), retrieved 2026-11-28. Only items indexed there carry a count; all other entries show a dash.",
+ "publications": [
+  {
+   "id": "p01",
+   "title": "Memorised, Not Diagnosed? Auditing Near-duplicate Leakage, Calibration and Explanation Faithfulness in Brain Tumour MRI Classification",
+   "authors": [
+    "Nishtha Kalia",
+    "Rishabh Aryan",
+    "Sarwan Singh",
+    "Nikshep Paliwal"
+   ],
+   "venue": "Elsevier SSRN",
+   "year": 2026,
+   "lead": false,
+   "topics": [
+    "bio"
+   ],
+   "type": "preprint",
+   "server": "ssrn",
+   "doi": "10.2139/ssrn.7736020",
+   "venue_url": "https://doi.org/10.2139/ssrn.7736020",
+   "links": [
+    {
+     "label": "SSRN",
+     "url": "https://ssrn.com/abstract=7736020"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/brain-tumor-mri-classification"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/brain-tumor-mri-classification/"
+    }
+   ],
+   "cited_by": 0
+  },
+  {
+   "id": "p02",
+   "title": "Seizure Types or Recording Fingerprints? A Provenance Audit and Leakage-aware Benchmark of Classifiers on the Bangalore EEG Epilepsy Dataset",
+   "authors": [
+    "Nikshep Paliwal",
+    "Nishtha Kalia",
+    "Rishabh Aryan",
+    "Gurpreet Singh",
+    "Sarwan Singh"
+   ],
+   "venue": "Elsevier SSRN",
+   "year": 2026,
+   "lead": false,
+   "topics": [
+    "eeg"
+   ],
+   "type": "preprint",
+   "server": "ssrn",
+   "doi": "10.2139/ssrn.7736139",
+   "venue_url": "https://doi.org/10.2139/ssrn.7736139",
+   "links": [
+    {
+     "label": "SSRN",
+     "url": "https://ssrn.com/abstract=7736139"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/beed-ml-study"
+    }
+   ],
+   "cited_by": 0
+  },
+  {
+   "id": "p03",
+   "title": "Algorithmic Amplification, Identity Deception, and Non-Consensual Intimate Imagery: A Research Framework for a Computational Discourse and Detection Study of the 2025 Nanjing \"Sister Hong\" Incident",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "Zenodo",
+   "year": 2026,
+   "lead": true,
+   "topics": [],
+   "type": "preprint",
+   "server": "zenodo",
+   "doi": "10.5281/zenodo.24553548",
+   "venue_url": "https://doi.org/10.5281/zenodo.24553548",
+   "links": [
+    {
+     "label": "Zenodo",
+     "url": "https://doi.org/10.5281/zenodo.24553548"
+    }
+   ],
+   "cited_by": 0
+  },
+  {
+   "id": "p04",
+   "title": "An Integrated Responsible AI Framework for Fairness, Interpretability, and Ethical Governance: A Provenance-Anchored, Auditable Evaluation on the UCI Adult Benchmark",
+   "authors": [
+    "Nikshep Paliwal",
+    "Rishabh Aryan",
+    "Nishtha Kalia"
+   ],
+   "venue": "Zenodo",
+   "year": 2026,
+   "lead": false,
+   "topics": [
+    "rai"
+   ],
+   "type": "preprint",
+   "server": "zenodo",
+   "doi": "10.5281/zenodo.23959426",
+   "venue_url": "https://doi.org/10.5281/zenodo.23959426",
+   "links": [
+    {
+     "label": "Zenodo",
+     "url": "https://zenodo.org/records/23959426"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/responsible-ai-uci-adult"
+    }
+   ],
+   "cited_by": 0
+  },
+  {
+   "id": "p05",
+   "title": "Integrated Artificial Intelligence, Internet of Things, and Digital Twin Technologies for Next-Generation Sustainable Engineering Ecosystems",
+   "authors": [
+    "Navin Kumar Goyal",
+    "Rishabh Aryan",
+    "Sweety Bakyarani E",
+    "J. Merlin Florrence",
+    "G. Nagaraj",
+    "Urlam Pranita"
+   ],
+   "venue": "2026 International Conference on Artificial Intelligence Research and Application (IEEE ICAIRA 2026)",
+   "year": 2026,
+   "lead": false,
+   "topics": [],
+   "type": "conference",
+   "doi": "10.1109/icaira72375.2026.11768523",
+   "venue_url": "https://doi.org/10.1109/icaira72375.2026.11768523",
+   "published_as": "Er. Rishabh Aryan",
+   "cited_by": 0
+  },
+  {
+   "id": "p06",
+   "title": "Towards Immersive Classrooms: Practical Approaches to AR and VR Adoption in Indian Educational Institutions",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "The Future of Engineering Innovations: Smart Technologies and Advanced Design @ 2026, vol. 3, p. 103, Chyren Publications, 742, Ground Floor, Maruti Chowk, Ghitorni, Delhi-30",
+   "year": 2026,
+   "lead": true,
+   "topics": [],
+   "type": "chapter",
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p07",
+   "title": "Automated Multi-Class Chest X-Ray Classification: A Hybrid cGAN-Transfer Learning Framework for Detecting Normal, Tuberculosis, Pneumonia, and COVID-19 Severity Levels",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "The Future of Engineering Innovations: Smart Technologies and Advanced Design @ 2026, vol. 3, p. 121, Chyren Publications, 742, Ground Floor, Maruti Chowk, Ghitorni, Delhi-30",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "bio"
+   ],
+   "type": "chapter",
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p08",
+   "title": "Predicting Student Dropout and Satisfaction in Virtual Learning Environments: A Comparative Study of ML Algorithms",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "The Future of Engineering Innovations: Smart Technologies and Advanced Design @ 2026, vol. 3, p. 136, Chyren Publications, 742, Ground Floor, Maruti Chowk, Ghitorni, Delhi-30",
+   "year": 2026,
+   "lead": true,
+   "topics": [],
+   "type": "chapter",
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p09",
+   "title": "Predictive Maintenance for Construction Sites: Leveraging IoT and AI for Minimizing Downtime",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "International Journal of Engineering Development and Research",
+   "year": 2026,
+   "lead": true,
+   "topics": [],
+   "type": "journal",
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p10",
+   "title": "Chronic Kidney Disease Stage Identification in HIV Infected Patients Using Supervised Machine Learning: A Review",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "International Journal of Versatile Research and Analysis",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "bio"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/Chronic-Kidney-Disease-Stage-Identification-in-HIV-Infected-Patients-Using-Supervised-ML"
+    }
+   ],
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p11",
+   "title": "Comparative Analysis of Traditional Machine Learning Algorithms for Text Classification in Natural Language Processing: A Study of Naive Bayes, Random Forest, and Support Vector Machine with TF-IDF Vectorization",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "High Technology Letters",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "sec"
+   ],
+   "type": "journal",
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p12",
+   "title": "Machine Learning-Based Fault Detection and Recovery Prediction in Digital Microfluidic Biochips: An Integrated XGBoost-SMOTE Framework",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "Xi'an Jianzhu Keji Daxue Xuebao/Journal of Xi'an University of Architecture and Technology",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "bio"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Zenodo copy",
+     "url": "https://doi.org/10.5281/zenodo.20657198"
+    }
+   ],
+   "published_as": "Aryan, Er. Rishabh",
+   "cited_by": 0
+  },
+  {
+   "id": "p13",
+   "title": "Mathematical Modeling and Image Processing Techniques for Early Detection of Tumor Heterogeneity in Medical Imaging",
+   "authors": [
+    "C. Balaji",
+    "Rishabh Aryan",
+    "Rachit Ahuja",
+    "Prabhat Bansal",
+    "Krishnan Bandyopadhyay",
+    "Prem Kumar"
+   ],
+   "venue": "Scientific Culture",
+   "year": 2026,
+   "lead": false,
+   "topics": [
+    "bio"
+   ],
+   "type": "journal",
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p14",
+   "title": "Hybrid Deep Learning Models with Attention Mechanisms for Short-Term Wind Speed Forecasting: A Comprehensive Review and Benchmarking of CNN–BiLSTM–Attention Using Synthetic SCADA-Style Data for Robust Preliminary Validation",
+   "authors": [
+    "Rishabh Aryan",
+    "Tryambak Hiwarkar"
+   ],
+   "venue": "International Journal of Multidisciplinary Engineering in Current Research (IJMEC)",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/cnn-bilstm-attention-synthetic-scada"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/cnn-bilstm-attention-synthetic-scada/"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p15",
+   "title": "Hybrid Deep Learning Models with Attention Mechanisms for Short-Term Wind Speed Forecasting: A Comprehensive Review and Benchmarking of CNN–BiLSTM–Attention on Real SCADA Data",
+   "authors": [
+    "Rishabh Aryan",
+    "Tryambak Hiwarkar"
+   ],
+   "venue": "International Journal of Multidisciplinary Engineering in Current Research (IJMEC)",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/cnn-bilstm-attention-real-scada"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/cnn-bilstm-attention-real-scada/"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p16",
+   "title": "Performance Benchmarking of a Novel CNN–BiLSTM–Attention Hybrid Model for Short-Term Spatiotemporal Wind Speed Forecasting Using Indian SCADA Data",
+   "authors": [
+    "Rishabh Aryan",
+    "Tryambak Hiwarkar"
+   ],
+   "venue": "International Journal of Engineering and Science Research (IJESR)",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/cnn-bilstm-attention-benchmarking-indian-scada"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/cnn-bilstm-attention-benchmarking-indian-scada/"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p17",
+   "title": "A Unified GeoAI Hybrid Framework for African Windscapes: Integrating Evolutionary Swarm, Fuzzy-Neuro Computing, and Probabilistic Spatio-Temporal Wind Forecasting for Sustainable Regional Energy Planning",
+   "authors": [
+    "Rishabh Aryan",
+    "Tryambak Hiwarkar"
+   ],
+   "venue": "African Journal of Geography and Regional Planning (AJGRP)",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/geoai-hybrid-ga-pso-anfis-wind-forecasting"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/geoai-hybrid-ga-pso-anfis-wind-forecasting/"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p18",
+   "title": "Explainable AI for Wind Speed Forecasting: SHAP and LIME Interpretability of the CNN–BiLSTM–Attention Model on Real-World Indian Wind Farm Data",
+   "authors": [
+    "Rishabh Aryan",
+    "Manimozhi I"
+   ],
+   "venue": "Journal of African Development (JAD)",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/xai-shap-lime-cnn-bilstm-attention-wind"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/xai-shap-lime-cnn-bilstm-attention-wind/"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p19",
+   "title": "Mathematical Formulations, Optimization, and Statistical Validation of Hybrid Deep Learning Models for Short-Term Wind Speed Forecasting: A Comparative Analysis of ANN, LSTM, SVM, ARIMA-ANN, CNN-BiLSTM, and CNN-BiLSTM-Attention Architectures",
+   "authors": [
+    "Rishabh Aryan",
+    "Manimozhi I"
+   ],
+   "venue": "International Journal for Research in Advanced Computer Science and Engineering",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/wind-forecasting-mathematical-formulations-validation"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/wind-forecasting-mathematical-formulations-validation/"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p20",
+   "title": "Modeling and Forecasting of Wind Speed Using ARIMA and SARIMA Models: An Empirical Study of Chennai City",
+   "authors": [
+    "Rishabh Aryan",
+    "Manimozhi I"
+   ],
+   "venue": "International Journal for Research in Advanced Computer Science and Engineering",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/arima-sarima-wind-speed-chennai"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/arima-sarima-wind-speed-chennai/"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p21",
+   "title": "Enhancing Dermatological Diagnosis Through Multimodal Deep Learning and Visual–Textual Data Fusion",
+   "authors": [
+    "I. Manimozhi",
+    "D. Lakshmi",
+    "Rishabh Aryan"
+   ],
+   "venue": "Revista Latinoamericana de la Papa",
+   "year": 2026,
+   "lead": false,
+   "topics": [
+    "bio"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Zenodo copy",
+     "url": "https://doi.org/10.5281/zenodo.20474712"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan",
+   "cited_by": 0
+  },
+  {
+   "id": "p22",
+   "title": "Neuro-Symbolic Deep Learning for Interpreting Pre-Columbian Geoglyphs and Rock Art in the Brazilian Amazon: Implementation of a Multimodal Model, Explainability Analysis, and Governance Frameworks for Indigenous Cultural Sovereignty",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "Revista Latinoamericana de la Papa",
+   "year": 2026,
+   "lead": true,
+   "topics": [],
+   "type": "journal",
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p23",
+   "title": "Trust, Explainability, and Workflow Integration of Multimodal AI in Dermatology: Insights from Indian Dermatologists",
+   "authors": [
+    "Rishabh Aryan",
+    "Manimozhi I"
+   ],
+   "venue": "International Journal of Engineering Development and Research",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "bio"
+   ],
+   "type": "journal",
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p24",
+   "title": "Revolutionising Dental Care Through Artificial Intelligence: Applications in Oral Surgery and Diagnostics",
+   "authors": [
+    "Rishabh Aryan",
+    "Tryambak Hiwarkar"
+   ],
+   "venue": "Revista Latinoamericana de la Papa",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "bio"
+   ],
+   "type": "journal",
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p25",
+   "title": "Machine Learning Applications in Autism Spectrum Disorder Therapy: Personalized Intervention Planning, Behavioral Monitoring, and Outcome Prediction",
+   "authors": [
+    "Rishabh Aryan",
+    "Tryambak Hiwarkar"
+   ],
+   "venue": "Revista Latinoamericana de la Papa",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "bio"
+   ],
+   "type": "journal",
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p26",
+   "title": "Riding the Wind Like Liezi: Re-Embodying Daoist Wu Wei and Feng-Qi Dynamics in Hybrid Deep Learning Models for Ultra-Accurate Wind Speed Forecasting",
+   "authors": [
+    "Rishabh Aryan",
+    "Manimozhi I"
+   ],
+   "venue": "Multidisciplinary Journal of Academic Publications",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/wuweidl-daoist-gated-wind-forecasting"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/wuweidl-daoist-gated-wind-forecasting/"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p27",
+   "title": "Wind Speed Forecasting Using Quantum Computing: A Hybrid Variational Quantum Circuit Approach on Indian SCADA Data",
+   "authors": [
+    "Rishabh Aryan",
+    "Sonam Eyden"
+   ],
+   "venue": "Engineering Universe For Scientific Research And Management",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind",
+    "quantum"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/hybrid-vqc-wind-speed-forecasting"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/hybrid-vqc-wind-speed-forecasting/"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p28",
+   "title": "Introduction to AI and Machine Learning for Modern Systems",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "Intellect Jurists Publishers - International Publishers and Distributors (India)",
+   "year": 2026,
+   "lead": true,
+   "topics": [],
+   "type": "book",
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p29",
+   "title": "Quantum-Classical Hybrid Intelligence for the Green Hydrogen Revolution: Quantum-Inspired Tensor Networks and Variational Quantum Circuits Integrated with CNN-BiLSTM-Multihead Attention for Hyper-Accurate Wind Speed Forecasting and Real-Time Electrolyzer Optimization on Indian SCADA Data",
+   "authors": [
+    "Rishabh Aryan",
+    "Sonam Eyden",
+    "Manimozhi I",
+    "Tryambak Hiwarkar"
+   ],
+   "venue": "Tanz Research Journal, 12(7), pp. 84-107",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind",
+    "quantum"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/cbma-tn-vqc-wind-green-hydrogen"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/cbma-tn-vqc-wind-green-hydrogen/"
+    }
+   ],
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p30",
+   "title": "A Retrieval-Augmented Large Language Model Framework for Intelligent Maritime Decision Support Systems",
+   "authors": [
+    "I. Manimozhi",
+    "D. Lakshmi",
+    "A. Akila",
+    "Rishabh Aryan"
+   ],
+   "venue": "Amet Global Maritime Summit (AGMS 2026), 1(1), p. 255",
+   "year": 2026,
+   "lead": false,
+   "topics": [
+    "agent"
+   ],
+   "type": "conference"
+  },
+  {
+   "id": "p31",
+   "title": "Physics-Informed Hybrid Classical-Quantum LSTM Network for Wind Speed Forecasting, Optimized via a Chaotic Lévy-Flight Quantum-Inspired Grey Wolf Metaheuristic",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "International Conference on Multidisciplinary Research and Global Perspectives (ICMRIGP 2026)",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind",
+    "quantum"
+   ],
+   "type": "conference",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/hcq-lstm-clqgwo-wind-forecasting"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/hcq-lstm-clqgwo-wind-forecasting/"
+    }
+   ]
+  },
+  {
+   "id": "p32",
+   "title": "Physics-Informed Hybrid Classical-Quantum LSTM Network for Wind Speed Forecasting, Optimized via a Chaotic Lévy-Flight Quantum-Inspired Grey Wolf Metaheuristic",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "Dianwang Jishu/Power System Technology, 50(3), pp. 245 - 279, Power System Technology Press",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind",
+    "quantum"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/hcq-lstm-clqgwo-wind-forecasting"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/hcq-lstm-clqgwo-wind-forecasting/"
+    }
+   ]
+  },
+  {
+   "id": "p33",
+   "title": "Artificial Intelligence Applications in Modern Defense Strategy and Decision Making Processes",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "Artificial Intelligence: Theory, Techniques, and Real-World Integration V6B77, vol. 1, pp. 100-109, Iterative International Publishers (IIP Series)",
+   "year": 2026,
+   "lead": true,
+   "topics": [],
+   "type": "chapter",
+   "doi": "10.58532/nbennuraitc9",
+   "venue_url": "https://doi.org/10.58532/nbennuraitc9",
+   "published_as": "Aryan, Er. Rishabh",
+   "cited_by": 0
+  },
+  {
+   "id": "p34",
+   "title": "Mathematical Foundations of AI",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "Artificial Intelligence: Theory, Techniques, and Real-World Integration V6B77, vol. 1, pp. 86-99, Iterative International Publishers (IIP Series)",
+   "year": 2026,
+   "lead": true,
+   "topics": [],
+   "type": "chapter",
+   "doi": "10.58532/nbennuraitc8",
+   "venue_url": "https://doi.org/10.58532/nbennuraitc8",
+   "cited_by": 0
+  },
+  {
+   "id": "p35",
+   "title": "Integration of Real Time IoT Sensor Networks and Advanced Wind Speed Forecasting Models Within an N8n Based Automation Framework for Predictive Maintenance of Wind Turbines and Enhanced Renewable Energy Grid Stability",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "International Journal of Engineering Applied Science and Management, 7(8), pp. 1-30, IJEASM Association, Bhopal, Madhya Pradesh (India)",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/iot-n8n-wind-turbine-predictive-maintenance"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/iot-n8n-wind-turbine-predictive-maintenance/"
+    }
+   ],
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p36",
+   "title": "Multi-Agent AI Chief of Staff for Turbine Fleet Operations: Integrating Advanced Wind Speed Forecasting to Optimise Real Time Performance, Maintenance and Grid Integration",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "International Journal of Artificial Intelligence and Computer Electronics, 2(3), pp. 1-32, IJAICE, Taurusavenue 105 2122 LS, Hoofddorp, Netherlands",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind",
+    "agent"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/multi-agent-turbine-fleet-chief-of-staff"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/multi-agent-turbine-fleet-chief-of-staff/"
+    }
+   ],
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p37",
+   "title": "Recursive Self-Optimizing Neural Architectures for Ultra-High-Resolution Wind Speed Forecasting and Autonomous Grid-Stabilization Protocols Under Extreme Uncertainty",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "International Journal of Artificial Intelligence and Communication Networks, 2(3), pp. 5-29, U.S. Center for Scholarly Excellence, 265 E River Park Circle, 1st Floor …",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind"
+   ],
+   "type": "journal",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/Rishabh-bgp/rso-net-wind-grid-stabilization"
+    },
+    {
+     "label": "Demo",
+     "url": "https://rishabh-bgp.github.io/rso-net-wind-grid-stabilization/"
+    }
+   ],
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p38",
+   "title": "From Rule-Based Systems to Retrieval-Augmented LLMs: A Comparative Review of AI Approaches for Maize Pest and Disease Management in Punjab",
+   "authors": [
+    "Rishabh Aryan",
+    "Anju",
+    "Satpal",
+    "Nishtha Kalia",
+    "Sarwan Singh"
+   ],
+   "venue": "Cadernos de Pós-Graduação em Direito Político e Econômico, 26(2), pp. 1069-1092, Centro de Estudos Acadêmicos Press (Center for Academic Studies Press)",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "agent"
+   ],
+   "type": "journal",
+   "cited_by": 0
+  },
+  {
+   "id": "p39",
+   "title": "Wind-Aware Multi-Agent UAV Coordination for Targeted Pesticide Application: A Chemical Exposure and Occupational Health Risk Assessment for Fall Armyworm Management in Spring Maize, Punjab",
+   "authors": [
+    "Rishabh Aryan",
+    "Anju",
+    "Satpal",
+    "Nishtha Kalia",
+    "Sarwan Singh"
+   ],
+   "venue": "Journal of Chemical Health Risks (JCHR), 16(5), pp. 169-188, Islamic Azad University",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind",
+    "agent"
+   ],
+   "type": "journal",
+   "cited_by": 0
+  },
+  {
+   "id": "p40",
+   "title": "A Hybrid CNN-Vision Transformer Framework for Multi-Class Plant Disease Identification from Leaf Images",
+   "authors": [
+    "Rishabh Aryan",
+    "Anju"
+   ],
+   "venue": "Journal of Machine Learning Innovations and Artificial Intelligence Horizons, 1(2), pp. 153-171, Notation Trendplus Publishing Pvt. Ltd",
+   "year": 2026,
+   "lead": true,
+   "topics": [],
+   "type": "journal",
+   "doi": "10.70903/jmliaih.2026.1209",
+   "venue_url": "https://doi.org/10.70903/jmliaih.2026.1209",
+   "cited_by": 0
+  },
+  {
+   "id": "p41",
+   "title": "Integrating Digital Agriculture and Smart Farming Technologies for Climate-Smart Crop Management: A Field-Based Evaluation of AI, IoT, and Precision Systems",
+   "authors": [
+    "Rishabh Aryan",
+    "Anju"
+   ],
+   "venue": "Journal of Environmental Agriculture and Agroecosystem Management, vol. 1, Vol. 1 No. 1 (2026): October, pp. 165-183, Notation Trendplus Publishing Pvt. Ltd",
+   "year": 2026,
+   "lead": true,
+   "topics": [],
+   "type": "journal"
+  },
+  {
+   "id": "p42",
+   "title": "Drug Dosage Dispensing Device",
+   "authors": [
+    "Rishabh Aryan",
+    "Sheik Arshad Ali",
+    "Jeff Walter Rajadurai OR",
+    "Purtee Kohli",
+    "Bidisha Borthakur",
+    "Vratika Arya"
+   ],
+   "venue": "Design application 526834-001 (India)",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "bio",
+    "ip"
+   ],
+   "type": "patent",
+   "filed": "2026-11-20",
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p43",
+   "title": "Smart Automated Energy and Mechanical Control Device",
+   "authors": [
+    "Rishabh Aryan",
+    "Muthuraman Subbiah",
+    "Madhavi R.P.",
+    "Priyanka Gaurav Jaiswal",
+    "Shyamal Mandal",
+    "Sweety Bakyarani E"
+   ],
+   "venue": "Design application 524970-001 (India)",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "ctrl",
+    "ip"
+   ],
+   "type": "patent",
+   "filed": "2026-11-04",
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p44",
+   "title": "Wearable Sensor for Sports and Medical Use",
+   "authors": [
+    "Nayankumar Manilal Malde",
+    "Bhaskar J. Raskar",
+    "Dr Rahul Dilipkumar Magdum",
+    "Nishant Bharti",
+    "Rishabh Aryan",
+    "Gitam Singh",
+    "Phatangare Ambadas Somnath",
+    "Mohit Kumar"
+   ],
+   "venue": "Patent 496859-001 (India)",
+   "year": 2026,
+   "lead": false,
+   "topics": [
+    "bio",
+    "ip"
+   ],
+   "type": "patent",
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p45",
+   "title": "AI-Based Autonomous Multi-Agent Cyber Threat Detection and Response System",
+   "authors": [
+    "Vivek Kothuru",
+    "R Sarath Babu",
+    "Roshan Suresh Bhanuse",
+    "Shyamal Mandal",
+    "Rishabh Aryan",
+    "P. Ramasubramanian"
+   ],
+   "venue": "Patent 510316-001 (India)",
+   "year": 2026,
+   "lead": false,
+   "topics": [
+    "sec",
+    "agent",
+    "ip"
+   ],
+   "type": "patent",
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p46",
+   "title": "Embodying Wu Wei and Ziran in Contemporary Practice: Daoist Philosophical Principles Applied to a Hybrid CNN-BiLSTM-Attention Model for Spatiotemporal Wind Speed Forecasting-Insights from Indian SCADA Data, Chennai ARIMA/SARIMA Analysis, and African",
+   "authors": [
+    "Rishabh Aryan"
+   ],
+   "venue": "Copyright Office, Government of India · LD-34737/2026-CO",
+   "year": 2026,
+   "lead": true,
+   "topics": [
+    "wind",
+    "ip"
+   ],
+   "type": "copyright",
+   "published_as": "Aryan, Er. Rishabh"
+  },
+  {
+   "id": "p47",
+   "title": "Hybrid Mechanical Waste-to-Energy Processing System",
+   "authors": [
+    "Prashant N. Shende",
+    "Prasun Chowdhury",
+    "Amol Dilipkumar Gaikwad",
+    "Rishabh Aryan",
+    "Smita Chandar Tolani",
+    "S. Robert Ravi"
+   ],
+   "venue": "Patent 20,262,107,892 (India)",
+   "year": 2026,
+   "lead": false,
+   "topics": [
+    "ip"
+   ],
+   "type": "patent"
+  },
+  {
+   "id": "p48",
+   "title": "Investigation of Farmer Livelihoods and the Role of Digital Technologies in Empowering Rural Communities in Bhagalpur, Bihar, India",
+   "authors": [
+    "Rishabh Aryan",
+    "Abdul Kalam"
+   ],
+   "venue": "Revista Latinoamericana de la Papa",
+   "year": 2025,
+   "lead": true,
+   "topics": [],
+   "type": "journal"
+  },
+  {
+   "id": "p49",
+   "title": "Early-Stage Hot Event Prediction in Social Networks Using a Bayesian Modeling Framework",
+   "authors": [
+    "Rishabh Aryan",
+    "Bhanu Priya"
+   ],
+   "venue": "International Journal of Information Technology and Computer Engineering",
+   "year": 2025,
+   "lead": true,
+   "topics": [],
+   "type": "journal",
+   "published_as": "Er. Rishabh Aryan"
+  },
+  {
+   "id": "p50",
+   "title": "Comprehensive Survey of Evolution of User Interface Banking and Financial Services Industry",
+   "authors": [
+    "Rishabh Aryan",
+    "Abdul Kalam"
+   ],
+   "venue": "International Research Journal of Humanities and Interdisciplinary Studies",
+   "year": 2024,
+   "lead": true,
+   "topics": [],
+   "type": "journal"
+  },
+  {
+   "id": "p51",
+   "title": "Designing Bio-Inspired Clay Bricks for Sustainable Construction: Harnessing Nature's Design for Reduced Environmental Impact and Enhanced Performance",
+   "authors": [
+    "Rishabh Aryan",
+    "Mahima Yadav",
+    "Abdul Kalam"
+   ],
+   "venue": "International Journal of Advance Research and Innovative Ideas in Education",
+   "year": 2024,
+   "lead": true,
+   "topics": [],
+   "type": "journal"
+  },
+  {
+   "id": "p52",
+   "title": "Optimization of the Brick Making Process: Identifying Pain Points and Opportunities for Improvement in Bhagalpur, Bihar",
+   "authors": [
+    "Rishabh Aryan",
+    "Chandan Kumar Pandey",
+    "Jaswinder Kaur"
+   ],
+   "venue": "International Journal of Advance Research and Innovative Ideas in Education",
+   "year": 2024,
+   "lead": true,
+   "topics": [],
+   "type": "journal"
+  },
+  {
+   "id": "p53",
+   "title": "IoT-Driven Parking Solution to Enhance DIT University’s Infrastructure",
+   "authors": [
+    "Ishaan Chaudhary",
+    "Rishabh Aryan",
+    "Abhishek Parmar",
+    "Gopal Lohar"
+   ],
+   "venue": "International Journal of Original Recent Advanced Research",
+   "year": 2024,
+   "lead": false,
+   "topics": [],
+   "type": "journal"
+  },
+  {
+   "id": "p54",
+   "title": "Enhancing Government-Citizen Interaction: Bridging Service Gaps Through Digital Design Solutions in Bihar, India",
+   "authors": [
+    "Rishabh Aryan",
+    "Abdul Kalam"
+   ],
+   "venue": "Revista Latinoamericana de la Papa",
+   "year": 2024,
+   "lead": true,
+   "topics": [],
+   "type": "journal"
+  },
+  {
+   "id": "p55",
+   "title": "Connecting the Dots: Mapping & Mastering the TSDPL Customer Experience",
+   "authors": [
+    "Rishabh Aryan",
+    "Abdul Kalam",
+    "Mahima Yadav",
+    "Subhash Chandra Pandey"
+   ],
+   "venue": "Revista Latinoamericana de la Papa",
+   "year": 2024,
+   "lead": true,
+   "topics": [],
+   "type": "journal"
+  },
+  {
+   "id": "p56",
+   "title": "A Study on Digital Marketing and its Impact on Revenue Generation",
+   "authors": [
+    "Rishabh Aryan",
+    "Poonam Gupta"
+   ],
+   "venue": "Revista Latinoamericana de la Papa",
+   "year": 2023,
+   "lead": true,
+   "topics": [],
+   "type": "journal"
+  },
+  {
+   "id": "p57",
+   "title": "Dakshin Bihar Gramin Bank: Redefining the Digital Banking Experience with a Unified UI",
+   "authors": [
+    "Rishabh Aryan",
+    "Poonam Gupta"
+   ],
+   "venue": "Revista Latinoamericana de la Papa",
+   "year": 2022,
+   "lead": true,
+   "topics": [],
+   "type": "journal"
+  },
+  {
+   "id": "p58",
+   "title": "To Study the Insurance Claims Detection Using Machine Learning",
+   "authors": [
+    "Rishabh Aryan",
+    "Amit Kumar Sahu"
+   ],
+   "venue": "Revista Latinoamericana de la Papa",
+   "year": 2022,
+   "lead": true,
+   "topics": [
+    "sec"
+   ],
+   "type": "journal"
+  }
+ ]
+}
