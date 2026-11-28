@@ -16,7 +16,14 @@
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
   var $ = function (s) { return document.querySelector(s); };
-  var DATA = null, PUBS = [], S = { q: '', year: 'all', type: 'all', lead: false, sort: 'year-desc' }, openIds = {}, coAll = false, lastBib = '';
+  var THEME_RE = {
+    wind: /wind/i,
+    BiLSTM: /cnn|bilstm|attention/i,
+    quantum: /quantum/i,
+    explainable: /explainab|interpretab|shap|lime/i,
+    biomed: /mri|eeg|dermat|dental|kidney|tumour|tumor|autism|chest|hiv|biochip/i
+  };
+  var DATA = null, PUBS = [], S = { q: '', year: 'all', type: 'all', lead: false, sort: 'year-desc', theme: '' }, openIds = {}, coAll = false, lastBib = '';
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
@@ -70,6 +77,7 @@
     if (skip !== 'type' && S.type !== 'all' && p.type !== S.type) return false;
     if (skip !== 'year' && S.year !== 'all' && String(p.year) !== S.year) return false;
     if (S.lead && !p.lead) return false;
+    if (S.theme && THEME_RE[S.theme] && !THEME_RE[S.theme].test(p.title)) return false;
     if (S.q) { var h = haystack(p); var ws = norm(S.q).split(/\s+/).filter(Boolean); for (var i = 0; i < ws.length; i++) { if (h.indexOf(ws[i]) < 0) return false; } }
     return true;
   }
@@ -81,7 +89,6 @@
       else if (s === 'year-asc') r = a.year - b.year;
       else if (s === 'title-asc') r = a.title.localeCompare(b.title);
       else if (s === 'title-desc') r = b.title.localeCompare(a.title);
-      else if (s === 'cited-desc') { var x = a.cited_by == null ? -1 : a.cited_by, y = b.cited_by == null ? -1 : b.cited_by; r = y - x || b.year - a.year; }
       return r || a._i - b._i;
     };
   }
@@ -113,7 +120,6 @@
         (p.filed ? '<div><dt>Filed: </dt><dd>' + esc(fmtDate(p.filed)) + '</dd></div>' : '') +
         (p.doi ? '<div><dt>DOI: </dt><dd>' + esc(p.doi) + '</dd></div>' : '') +
         (p.published_as ? '<div><dt>Published as: </dt><dd>' + esc(p.published_as) + '</dd></div>' : '') +
-        '<div><dt>Citations: </dt><dd>' + (p.cited_by == null ? 'not indexed in OpenAlex' : p.cited_by + ' (OpenAlex)') + '</dd></div>' +
         '</dl>';
     }
     return '<tr class="' + (p.lead ? 'lead' : '') + '"><td>' +
@@ -122,10 +128,10 @@
       '<div class="au">' + authorsHtml(p) + '</div>' +
       '<div class="vn">' + venue + '</div>' +
       '<div class="act">' + acts.join('') + '</div>' + det +
-      '</td><td class="c" data-l="Cited by">' + (p.cited_by == null ? '\u2013' : p.cited_by) + '</td><td class="c" data-l="Year">' + p.year + '</td></tr>';
+      '</td><td class="c" data-l="Year">' + p.year + '</td></tr>';
   }
   function table(list) {
-    return '<table class="pubs"><thead><tr><th scope="col">Title / Authors / Venue</th><th scope="col" class="c">Cited by</th><th scope="col" class="c">Year</th></tr></thead><tbody>' + list.map(row).join('') + '</tbody></table>';
+    return '<table class="pubs"><thead><tr><th scope="col">Title / Authors / Venue</th><th scope="col" class="c">Year</th></tr></thead><tbody>' + list.map(row).join('') + '</tbody></table>';
   }
   function render() {
     var cmp = sorter(), shown = PUBS.filter(function (p) { return matches(p); });
@@ -145,6 +151,7 @@
     if (!shown.length) html = '<div class="card empty">No entries match. Try a different word or press Reset.</div>';
     $('#sections').innerHTML = html;
     $('#count').textContent = shown.length + ' of ' + PUBS.length + ' entries';
+    markThemes();
     // type chips with counts
     var base = PUBS.filter(function (p) { return matches(p, 'type'); });
     var th = '<button type="button" class="tchip" data-type="all" aria-pressed="' + (S.type === 'all') + '">All<span class="n">' + base.length + '</span></button>';
@@ -170,13 +177,105 @@
   }
 
   /* ---------- sidebar ---------- */
-  function metrics() {
-    var c = PUBS.filter(function (p) { return p.cited_by != null; }).map(function (p) { return p.cited_by; }).sort(function (a, b) { return b - a; });
-    var total = c.reduce(function (a, b) { return a + b; }, 0), h = 0;
-    c.forEach(function (v, i) { if (v >= i + 1) h = i + 1; });
-    var i10 = c.filter(function (v) { return v >= 10; }).length;
-    $('#metrics').innerHTML = '<thead><tr><th></th><th>All</th></tr></thead><tbody><tr><td>Citations</td><td>' + total + '</td></tr><tr><td>h-index</td><td>' + h + '</td></tr><tr><td>i10-index</td><td>' + i10 + '</td></tr><tr><td>Entries listed</td><td>' + PUBS.length + '</td></tr><tr><td>First or sole author</td><td>' + PUBS.filter(function (p) { return p.lead; }).length + '</td></tr></tbody>';
-    $('#metricsNote').textContent = 'Computed only from the ' + c.length + ' entries indexed in OpenAlex (retrieved ' + fmtDate(DATA.generated) + '). The other ' + (PUBS.length - c.length) + ' are not indexed there, so they show a dash and are not counted. No numbers are estimated.';
+  function venueKey(v) {
+    return String(v)
+      .replace(/,?\s*vol\.?\s*\d.*/i, '')
+      .replace(/,?\s*\d+\(\d+\).*$/, '')
+      .replace(/,?\s*pp?\.\s*\d.*$/i, '')
+      .replace(/,\s*\d{4}.*$/, '')
+      .replace(/\s+/g, ' ')
+      .replace(/^[ ,]+|[ ,]+$/g, '');
+  }
+  function countOf(pred) { return PUBS.filter(pred).length; }
+  function markThemes() {
+    document.querySelectorAll('.theme[data-theme]').forEach(function (b) {
+      b.setAttribute('aria-pressed', S.theme === b.dataset.theme ? 'true' : 'false');
+    });
+  }
+  function highlights() {
+    var n = PUBS.length;
+    var lead = countOf(function (p) { return p.lead; });
+    var journals = countOf(function (p) { return p.type === 'journal'; });
+    var conf = countOf(function (p) { return p.type === 'conference'; });
+    var ieee = countOf(function (p) { return p.type === 'conference' && /IEEE/i.test(p.venue); });
+    var chapters = countOf(function (p) { return p.type === 'chapter'; });
+    var books = countOf(function (p) { return p.type === 'book'; });
+    var pre = countOf(function (p) { return p.type === 'preprint'; });
+    var ssrn = countOf(function (p) { return p.server === 'ssrn'; });
+    var zenodo = countOf(function (p) { return p.server === 'zenodo'; });
+    var patents = countOf(function (p) { return p.type === 'patent'; });
+    var copyright = countOf(function (p) { return p.type === 'copyright'; });
+    var years = PUBS.map(function (p) { return p.year; });
+    var y0 = Math.min.apply(null, years), y1 = Math.max.apply(null, years);
+    var co = {};
+    PUBS.forEach(function (p) { p.authors.forEach(function (a) { if (a !== SELF) co[a] = 1; }); });
+    var coN = Object.keys(co).length;
+    var venues = {};
+    PUBS.forEach(function (p) {
+      if (p.type === 'patent' || p.type === 'copyright') return;
+      venues[venueKey(p.venue)] = 1;
+    });
+    var venN = Object.keys(venues).length;
+    var pct = Math.round(lead / n * 100);
+    $('#hlTag').textContent = 'AI for wind energy and the grid, quantum-hybrid models on simulators, explainable systems and biomedical imaging \u2014 ' + n + ' research outputs, ' + lead + ' as first or sole author.';
+    $('#hlHero').innerHTML =
+      '<div class="hl-stat"><span class="n" data-count="' + n + '">0</span><span class="l">Research outputs</span></div>' +
+      '<div class="hl-stat"><span class="n" data-count="' + lead + '">0</span><span class="l">First or sole author</span><span class="sub">' + pct + '% of the list</span></div>' +
+      '<div class="hl-stat wide"><span class="n range">' + y0 + '\u2013' + y1 + '</span><span class="l">Years active</span></div>';
+    $('#hlGrid').innerHTML = [
+      [journals, 'Journal articles'],
+      [conf, 'Conference papers' + (ieee ? ', including IEEE ICAIRA 2026' : '')],
+      [chapters + books, 'Book chapters and books (' + chapters + ' + ' + books + ')'],
+      [pre, 'Preprints \u00b7 ' + ssrn + ' Elsevier SSRN + ' + zenodo + ' Zenodo'],
+      [patents, 'Patents and design applications'],
+      [copyright, 'Copyright registration'],
+      [coN, 'Distinct co-authors'],
+      [venN, 'Journals, conferences and publishers']
+    ].map(function (row) {
+      return '<div class="hl-card"><span class="n" data-count="' + row[0] + '">0</span><span class="l">' + esc(row[1]) + '</span></div>';
+    }).join('');
+    function themeCount(key) {
+      return countOf(function (p) { return THEME_RE[key] && THEME_RE[key].test(p.title); });
+    }
+    var themeRows = [
+      ['wind', 'Wind speed forecasting and grid integration', themeCount('wind')],
+      ['BiLSTM', 'Deep learning / CNN\u2013BiLSTM\u2013attention', themeCount('BiLSTM')],
+      ['quantum', 'Quantum-hybrid ML (simulator-based)', themeCount('quantum')],
+      ['explainable', 'Explainable AI', themeCount('explainable')],
+      ['biomed', 'Biomedical AI / MRI', themeCount('biomed')]
+    ];
+    $('#hlThemes').innerHTML = themeRows.map(function (t) {
+      return '<button type="button" class="theme" data-theme="' + esc(t[0]) + '" title="' + t[2] + ' listed works">' + esc(t[1]) + '<span class="n">' + t[2] + '</span></button>';
+    }).join('');
+    animateCounts();
+  }
+  var counted = false;
+  function animateCounts() {
+    var nodes = document.querySelectorAll('[data-count]');
+    if (!nodes.length) return;
+    function run() {
+      if (counted) return;
+      counted = true;
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      [].forEach.call(nodes, function (el) {
+        var to = +el.getAttribute('data-count');
+        if (reduce) { el.textContent = to; return; }
+        var start = null, ms = 900 + Math.min(to, 60) * 6;
+        function tick(now) {
+          if (!start) start = now;
+          var t = Math.min(1, (now - start) / ms);
+          var e = 1 - Math.pow(1 - t, 3);
+          el.textContent = Math.round(e * to);
+          if (t < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      });
+    }
+    if (typeof IntersectionObserver === 'undefined') { run(); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { run(); io.disconnect(); } });
+    }, { threshold: 0.25 });
+    io.observe($('.hl') || nodes[0]);
   }
   function coauthors() {
     var m = {};
@@ -193,7 +292,7 @@
     $('#year').addEventListener('change', function (e) { S.year = e.target.value; render(); });
     $('#sort').addEventListener('change', function (e) { S.sort = e.target.value; render(); });
     $('#lead').addEventListener('change', function (e) { S.lead = e.target.checked; render(); });
-    $('#reset').addEventListener('click', function () { S = { q: '', year: 'all', type: 'all', lead: false, sort: 'year-desc' }; sync(); render(); });
+    $('#reset').addEventListener('click', function () { S = { q: '', year: 'all', type: 'all', lead: false, sort: 'year-desc', theme: '' }; sync(); render(); markThemes(); });
     $('#exportAll').addEventListener('click', function () {
       var l = PUBS.filter(function (p) { return matches(p); }).sort(sorter());
       if (!l.length) { toast('Nothing to export'); return; }
@@ -202,13 +301,17 @@
     $('#dlgCopy').addEventListener('click', function () { copy(lastBib, 'BibTeX copied'); });
     $('#dlgDl').addEventListener('click', function () { download('rishabh-aryan-publications.bib', lastBib); });
     document.addEventListener('click', function (e) {
-      var t = e.target.closest('[data-tg],[data-bib],[data-type],[data-year],[data-co]');
+      var t = e.target.closest('[data-tg],[data-bib],[data-type],[data-year],[data-co],[data-theme]');
       if (!t) return;
       if (t.dataset.tg) { openIds[t.dataset.tg] = !openIds[t.dataset.tg]; render(); var b = document.querySelector('[data-tg="' + t.dataset.tg + '"]'); if (b) b.focus(); }
       else if (t.dataset.bib) { var p = PUBS.filter(function (x) { return x.id === t.dataset.bib; })[0]; showBib([p], 'BibTeX · ' + p.id.toUpperCase()); }
       else if (t.dataset.type) { S.type = t.dataset.type; render(); }
       else if (t.dataset.year) { S.year = S.year === t.dataset.year ? 'all' : t.dataset.year; sync(); render(); }
       else if (t.dataset.co) { S.q = t.dataset.co; sync(); render(); $('#results').scrollIntoView({ behavior: 'smooth' }); }
+      else if (t.dataset.theme) {
+        S.theme = S.theme === t.dataset.theme ? '' : t.dataset.theme;
+        markThemes(); render(); $('#results').scrollIntoView({ behavior: 'smooth' });
+      }
     });
     $('#coMore').addEventListener('click', function () { coAll = !coAll; coauthors(); });
   }
@@ -223,8 +326,8 @@
     S.q = u.get('q') || ''; S.type = u.get('type') || 'all'; S.year = u.get('year') || 'all'; S.lead = u.get('lead') === '1'; S.sort = u.get('sort') || 'year-desc';
     if (!TYPES.some(function (t) { return t[0] === S.type; })) S.type = 'all';
     if (!years[S.year]) S.year = 'all';
-    if (['year-desc', 'year-asc', 'title-asc', 'title-desc', 'cited-desc'].indexOf(S.sort) < 0) S.sort = 'year-desc';
-    sync(); bind(); metrics(); coauthors(); render();
+    if (['year-desc', 'year-asc', 'title-asc', 'title-desc'].indexOf(S.sort) < 0) S.sort = 'year-desc';
+    sync(); bind(); highlights(); coauthors(); render();
   }
   fetch('data/publications.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(init).catch(function () {
     $('#sections').innerHTML = '<div class="card empty">Could not load data/publications.json. Open the <a href="https://github.com/Rishabh-bgp/scholar-profile">repository</a> instead.</div>';
